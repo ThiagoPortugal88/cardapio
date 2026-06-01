@@ -39,16 +39,18 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;b
 .bl-fresh{background:#fee2e2;color:#b91c1c}
 .bl-ind{background:#ede9fe;color:#5b21b6}
 .bl-avulsa{background:#1a1a1a;color:#fff}
-.check-item{display:flex;align-items:center;gap:11px;padding:11px 14px;border-bottom:1px solid #f5f5f5}
+
+/* CHECK ITEM — quantidade destacada */
+.check-item{display:flex;align-items:center;gap:10px;padding:11px 14px;border-bottom:1px solid #f5f5f5}
 .check-item:last-child{border-bottom:none}
 .check-item.done .item-name{text-decoration:line-through;color:#bbb}
-.check-item.done .item-detail,.check-item.done .item-qty{color:#ccc}
+.check-item.done .item-detail,.check-item.done .qty-pill{opacity:.4}
 .checkbox{width:24px;height:24px;border-radius:50%;border:2px solid #d0d0d0;display:flex;align-items:center;justify-content:center;flex-shrink:0;cursor:pointer;font-size:12px;color:transparent;transition:all .15s}
 .checkbox.checked{background:#1a1a1a;border-color:#1a1a1a;color:#fff}
 .item-info{flex:1;min-width:0}
 .item-name{font-size:14px;font-weight:500;color:#1a1a1a}
 .item-detail{font-size:11px;color:#999;margin-top:1px}
-.item-qty{font-size:12px;font-weight:700;color:#777;white-space:nowrap;flex-shrink:0;cursor:pointer;padding:3px 8px;background:#f5f5f5;border-radius:8px;border:none;font-family:inherit}
+.qty-pill{font-size:12px;font-weight:800;color:#fff;white-space:nowrap;flex-shrink:0;padding:4px 10px;border-radius:20px;background:#374151;border:none;font-family:inherit;cursor:pointer;letter-spacing:.01em}
 .edit-btn{width:28px;height:28px;border:none;background:#f5f5f5;border-radius:50%;font-size:13px;cursor:pointer;flex-shrink:0}
 .del-btn{width:28px;height:28px;border:none;background:#fee2e2;border-radius:50%;font-size:13px;cursor:pointer;flex-shrink:0}
 .edit-row{display:flex;gap:7px;padding:9px 14px;border-bottom:1px solid #f0f0f0;background:#fafafa;flex-wrap:wrap}
@@ -60,6 +62,8 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;b
 .cancel-btn{padding:7px 11px;background:#f0f0f0;color:#666;border:none;border-radius:8px;font-size:13px;cursor:pointer}
 .reset-btn{display:flex;align-items:center;justify-content:center;width:100%;padding:12px;background:#fff;border:1px solid #e5e5e5;border-radius:12px;font-size:13px;font-weight:600;color:#666;cursor:pointer;margin-top:6px}
 .section-label{font-size:10px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#999;margin:12px 0 7px}
+
+/* LISTA LIVRE */
 .lista-livre{padding:16px}
 .add-form{background:#fff;border:1px solid #e5e5e5;border-radius:14px;padding:14px;margin-bottom:14px}
 .add-form-title{font-size:13px;font-weight:700;margin-bottom:10px;color:#444}
@@ -69,16 +73,18 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;b
 .add-qty-input{width:85px;border:1px solid #d5d5d5;border-radius:10px;padding:10px 10px;font-size:14px;font-family:inherit;background:#f9f9f9;text-align:center}
 .add-qty-input:focus{outline:none;border-color:#1a1a1a;background:#fff}
 .add-submit{width:100%;padding:11px;background:#1a1a1a;color:#fff;border:none;border-radius:10px;font-size:14px;font-weight:700;cursor:pointer}
-.free-item{display:flex;align-items:center;gap:11px;padding:12px 14px;border-bottom:1px solid #f5f5f5}
+.free-item{display:flex;align-items:center;gap:10px;padding:12px 14px;border-bottom:1px solid #f5f5f5}
 .free-item:last-child{border-bottom:none}
 .free-item.done .free-name{text-decoration:line-through;color:#bbb}
+.free-item.done .free-qty-badge{opacity:.4}
 .free-name{font-size:14px;font-weight:500;flex:1;color:#1a1a1a}
-.free-qty-badge{font-size:12px;font-weight:700;color:#666;background:#f0f0f0;padding:3px 8px;border-radius:8px;cursor:pointer;border:none;font-family:inherit;white-space:nowrap}
+.free-qty-badge{font-size:12px;font-weight:800;color:#fff;background:#374151;padding:4px 10px;border-radius:20px;cursor:pointer;border:none;font-family:inherit;white-space:nowrap}
 .free-name-input{flex:1;border:1px solid #d0d0d0;border-radius:8px;padding:7px 10px;font-size:14px;font-family:inherit;background:#fff}
 .free-name-input:focus{outline:none;border-color:#1a1a1a}
 .empty-state{text-align:center;padding:40px 20px;color:#bbb}
 .empty-state .big{font-size:40px;margin-bottom:10px}
-.empty-state p{font-size:14px}
+
+/* CARDÁPIO */
 .cal-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;padding:14px}
 .cal-wrap table{min-width:480px;width:100%;border-collapse:separate;border-spacing:4px}
 .ch{padding:7px 4px;border-radius:8px;font-size:10px;font-weight:700;text-align:center;line-height:1.3}
@@ -86,7 +92,8 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;b
 .ch-inter{background:#dcfce7;color:#15803d}
 .ch-livre{background:#dbeafe;color:#1d4ed8}
 .td-label{background:#f5f5f5;font-size:10px;font-weight:700;color:#777;text-align:center;padding:6px 3px;border-radius:8px;vertical-align:middle;border:1px solid #e5e5e5}
-.meal{border-radius:8px;padding:7px 7px;font-size:10px;line-height:1.35;border:1px solid transparent}
+.meal{border-radius:8px;padding:7px 7px;font-size:10px;line-height:1.35;border:1px solid transparent;cursor:pointer;transition:opacity .1s}
+.meal:active{opacity:.7}
 .meal-zero{border-color:#fca5a5;background:#fff5f5}
 .meal-inter{border-color:#86efac;background:#f0fdf4}
 .meal-livre{border-color:#93c5fd;background:#eff6ff}
@@ -94,19 +101,40 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;b
 .meal-zero .meal-name{color:#991b1b}
 .meal-inter .meal-name{color:#166534}
 .meal-livre .meal-name{color:#1e40af}
+.meal-tap{font-size:9px;color:#aaa;margin-top:3px;display:block}
 .badge{display:inline-block;font-size:9px;font-weight:700;padding:1px 5px;border-radius:6px}
 .badge-lote{background:#dbeafe;color:#1d4ed8}
 .badge-desc{background:#dcfce7;color:#15803d}
 .legend{display:flex;flex-wrap:wrap;gap:8px;padding:0 14px 14px}
 .leg{display:flex;align-items:center;gap:5px;font-size:11px;color:#555}
 .leg-dot{width:8px;height:8px;border-radius:50%}
+
+/* RECEITA */
+.receita-page{padding:16px 16px 24px}
+.receita-hero{border-radius:16px;padding:24px 20px;margin-bottom:16px;text-align:center}
+.receita-emoji{font-size:48px;margin-bottom:8px}
+.receita-titulo{font-size:22px;font-weight:800;color:#fff;margin-bottom:4px}
+.receita-sub{font-size:13px;color:rgba(255,255,255,.75)}
+.receita-card{background:#fff;border:1px solid #e5e5e5;border-radius:14px;padding:16px;margin-bottom:12px}
+.receita-card-title{font-size:13px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:#666;margin-bottom:12px;display:flex;align-items:center;gap:6px}
+.ing-item{display:flex;align-items:baseline;justify-content:space-between;padding:7px 0;border-bottom:1px solid #f5f5f5;gap:8px}
+.ing-item:last-child{border-bottom:none}
+.ing-nome{font-size:14px;color:#1a1a1a}
+.ing-qty{font-size:13px;font-weight:800;color:#fff;background:#374151;padding:3px 9px;border-radius:14px;white-space:nowrap;flex-shrink:0}
+.prep-step{display:flex;gap:12px;margin-bottom:14px}
+.prep-step:last-child{margin-bottom:0}
+.step-num{width:26px;height:26px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:800;color:#fff;flex-shrink:0;margin-top:1px}
+.step-txt{font-size:14px;line-height:1.6;color:#333;flex:1}
+.tip-box{background:#FFF8E1;border:1px solid #FDE68A;border-radius:12px;padding:12px 14px;font-size:13px;color:#92400e;line-height:1.6}
+
+/* SYNC / TOAST */
 .sync-dot{width:8px;height:8px;border-radius:50%;background:#ccc;flex-shrink:0}
 .sync-dot.online{background:#22c55e}
 .toast{position:fixed;bottom:80px;left:50%;transform:translateX(-50%);background:#1a1a1a;color:#fff;padding:9px 18px;border-radius:20px;font-size:13px;font-weight:600;z-index:999;opacity:0;transition:opacity .25s;pointer-events:none;white-space:nowrap}
 .toast.show{opacity:1}
 .loading{display:flex;flex-direction:column;align-items:center;justify-content:center;height:100vh;color:#999;font-size:14px;gap:16px}
 .spinner{width:32px;height:32px;border:3px solid #e5e5e5;border-top-color:#1a1a1a;border-radius:50%;animation:spin .7s linear infinite}
-.error-box{background:#fff;border:1px solid #fca5a5;border-radius:14px;padding:20px;margin:20px;text-align:center;font-size:14px;color:#991b1b;line-height:1.6}
+.error-box{background:#fff;border:1px solid #fca5a5;border-radius:14px;padding:20px;margin:20px;text-align:center;font-size:13px;color:#991b1b;line-height:1.6}
 @keyframes spin{to{transform:rotate(360deg)}}
 </style>
 </head>
@@ -114,23 +142,504 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;b
 <div id="app"><div class="loading"><div class="spinner"></div><span>Conectando...</span></div></div>
 <div class="toast" id="toast"></div>
 
-<!-- Firebase Compat SDK — funciona em qualquer navegador incluindo Safari iOS -->
 <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-app-compat.js"></script>
 <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-firestore-compat.js"></script>
 <script>
-var firebaseConfig = {
-  apiKey: "AIzaSyDimvRNS9eYuK8rAEKGvBJ20RyFy090j5k",
-  authDomain: "cardapio-portugal.firebaseapp.com",
-  projectId: "cardapio-portugal",
-  storageBucket: "cardapio-portugal.firebasestorage.app",
-  messagingSenderId: "140088301216",
-  appId: "1:140088301216:web:b4c79f8c0d4164fd4f5bc5"
-};
-firebase.initializeApp(firebaseConfig);
+firebase.initializeApp({
+  apiKey:"AIzaSyDimvRNS9eYuK8rAEKGvBJ20RyFy090j5k",
+  authDomain:"cardapio-portugal.firebaseapp.com",
+  projectId:"cardapio-portugal",
+  storageBucket:"cardapio-portugal.firebasestorage.app",
+  messagingSenderId:"140088301216",
+  appId:"1:140088301216:web:b4c79f8c0d4164fd4f5bc5"
+});
 var db = firebase.firestore();
 
 // ============================
-// DADOS
+// RECEITAS
+// ============================
+var RECEITAS = {
+  "Fricassê de frango + calabresa": {
+    emoji:"🍗", cor:"#880E4F", porcoes:"5 pessoas",
+    tempo:"45 min", dificuldade:"Fácil",
+    ingredientes:[
+      {n:"Peito de frango", q:"1,2 kg"},
+      {n:"Calabresa defumada fatiada", q:"400 g"},
+      {n:"Cebola média", q:"2 unid."},
+      {n:"Alho", q:"4 dentes"},
+      {n:"Milho verde (lata)", q:"1 lata"},
+      {n:"Creme de leite", q:"2 caixas"},
+      {n:"Requeijão cremoso", q:"1 pote"},
+      {n:"Azeite", q:"3 col. sopa"},
+      {n:"Sal, pimenta e salsinha", q:"a gosto"},
+    ],
+    preparo:[
+      "Cozinhe o frango em água com sal, alho e cebola por 25 min. Desfie bem e reserve o caldo.",
+      "Refogue a calabresa fatiada em azeite até dourar. Adicione cebola e alho picados e refogue mais 3 min.",
+      "Adicione o frango desfiado e misture bem.",
+      "Junte o milho escorrido, o creme de leite e o requeijão. Misture em fogo baixo até encorpar.",
+      "Ajuste o sal e a pimenta. Finalize com salsinha picada.",
+      "Sirva com arroz branco. Para congelar: deixe esfriar completamente, divida em porções e congele por até 3 meses.",
+    ],
+    dica:"Para descongelar: leve à geladeira na véspera ou aqueça diretamente em fogo baixo com um pouco de água.",
+  },
+  "Rosbife": {
+    emoji:"🥩", cor:"#7f1d1d", porcoes:"3 pessoas",
+    tempo:"40 min + descanso", dificuldade:"Médio",
+    ingredientes:[
+      {n:"Contrafilé ou coxão mole", q:"700 g"},
+      {n:"Alho", q:"4 dentes"},
+      {n:"Azeite", q:"3 col. sopa"},
+      {n:"Mostarda Dijon", q:"1 col. sopa"},
+      {n:"Molho inglês", q:"2 col. sopa"},
+      {n:"Alecrim fresco", q:"2 ramos"},
+      {n:"Sal grosso e pimenta-do-reino", q:"a gosto"},
+    ],
+    preparo:[
+      "Misture azeite, alho amassado, mostarda, molho inglês, alecrim, sal e pimenta. Marine a carne por 30 min em temperatura ambiente.",
+      "Aqueça uma frigideira grande em fogo alto. Sele a carne por todos os lados até dourar bem (±4 min por lado).",
+      "Leve ao forno preaquecido a 200°C por 15–20 min para ao ponto, ou 25 min para bem passado.",
+      "Deixe descansar 10 min antes de fatiar — isso mantém o suco da carne.",
+      "Fatie fino e sirva com salada verde e molho inglês.",
+    ],
+    dica:"O segredo do rosbife é fatiar fino e deixar descansar antes de cortar. Pode ser servido frio no dia seguinte também!",
+  },
+  "Escondidinho + carne moída": {
+    emoji:"🫙", cor:"#7c3aed", porcoes:"5 pessoas",
+    tempo:"50 min", dificuldade:"Fácil",
+    ingredientes:[
+      {n:"Carne moída", q:"800 g"},
+      {n:"Batata-doce ou aipim cozido", q:"1 kg"},
+      {n:"Cebola", q:"1 unid."},
+      {n:"Alho", q:"3 dentes"},
+      {n:"Tomate", q:"2 unid."},
+      {n:"Molho de tomate", q:"½ lata"},
+      {n:"Requeijão cremoso", q:"1 pote"},
+      {n:"Queijo parmesão ralado", q:"4 col. sopa"},
+      {n:"Azeite, sal e pimenta", q:"a gosto"},
+    ],
+    preparo:[
+      "Refogue cebola e alho no azeite. Adicione a carne moída e cozinhe até secar bem. Tempere com sal, pimenta e molho de tomate. Reserve.",
+      "Cozinhe a batata-doce ou aipim até amolecer. Amasse com sal e o requeijão até virar um purê cremoso.",
+      "Em refratário grande: coloque o purê na base, depois a carne moída por cima.",
+      "Cubra com mais purê e finalize com queijo parmesão ralado.",
+      "Leve ao forno 200°C por 20 min até dourar.",
+      "Para congelar: monte em marmitas individuais antes de ir ao forno. Congele e asse direto do freezer por 35–40 min.",
+    ],
+    dica:"Com aipim fica ainda mais saboroso! Se quiser mais cremoso, adicione um fio de creme de leite no purê.",
+  },
+  "Nachos": {
+    emoji:"🌮", cor:"#b45309", porcoes:"3 pessoas",
+    tempo:"20 min", dificuldade:"Fácil",
+    ingredientes:[
+      {n:"Chips de nachos (tortilha)", q:"1 pacote"},
+      {n:"Carne moída temperada", q:"300 g"},
+      {n:"Cream cheese", q:"200 g"},
+      {n:"Queijo parmesão ralado", q:"4 col. sopa"},
+      {n:"Tomate picado", q:"1 unid."},
+      {n:"Cebola roxa", q:"½ unid."},
+      {n:"Páprica defumada", q:"1 col. chá"},
+      {n:"Sal e pimenta", q:"a gosto"},
+    ],
+    preparo:[
+      "Tempere e refogue a carne moída com cebola, alho e páprica até secar. Reserve.",
+      "Misture o cream cheese com um pouco de parmesão e leve ao micro-ondas por 30s para amolecer.",
+      "Em uma assadeira, espalhe os nachos, coloque a carne por cima e regue com o molho de cream cheese.",
+      "Polvilhe parmesão e leve ao forno 200°C por 8–10 min até derreter.",
+      "Finalize com tomate e cebola roxa frescos picados.",
+    ],
+    dica:"Sirva imediatamente! Nachos ficam murchos se ficarem parados. Pode adicionar jalapeño ou guacamole.",
+  },
+  "Omelete": {
+    emoji:"🍳", cor:"#d97706", porcoes:"3 pessoas",
+    tempo:"15 min", dificuldade:"Fácil",
+    ingredientes:[
+      {n:"Ovos", q:"8 unid."},
+      {n:"Queijo parmesão ou muçarela", q:"100 g"},
+      {n:"Presunto ou calabresa", q:"100 g"},
+      {n:"Sal e pimenta-do-reino", q:"a gosto"},
+      {n:"Manteiga", q:"1 col. sopa"},
+      {n:"Salsinha e cebolinha", q:"a gosto"},
+    ],
+    preparo:[
+      "Bata os ovos com sal, pimenta e ervas até ficar homogêneo.",
+      "Aqueça a frigideira com manteiga em fogo médio.",
+      "Despeje os ovos e deixe firmar nas bordas por 2–3 min.",
+      "Adicione o recheio (queijo + presunto) em metade da omelete.",
+      "Dobre ao meio e deixe mais 1–2 min até o queijo derreter.",
+      "Sirva imediatamente com salada verde.",
+    ],
+    dica:"Para omelete fofinha: não mexa enquanto assa! O segredo é deixar firmar naturalmente.",
+  },
+  "Carne de panela + macarrão": {
+    emoji:"🍝", cor:"#1B5E20", porcoes:"5 pessoas",
+    tempo:"2h", dificuldade:"Fácil",
+    ingredientes:[
+      {n:"Acém ou coxão mole", q:"1,5 kg"},
+      {n:"Cebola", q:"2 unid."},
+      {n:"Alho", q:"5 dentes"},
+      {n:"Tomate", q:"3 unid."},
+      {n:"Extrato de tomate", q:"2 col. sopa"},
+      {n:"Cenoura", q:"1 unid."},
+      {n:"Pimentão", q:"1 unid."},
+      {n:"Louro", q:"2 folhas"},
+      {n:"Sal, pimenta e páprica", q:"a gosto"},
+      {n:"Macarrão (penne)", q:"500 g"},
+    ],
+    preparo:[
+      "Tempere a carne com sal, pimenta e páprica. Sele em panela de pressão com azeite até dourar bem por todos os lados.",
+      "Adicione cebola, alho, tomate, cenoura, pimentão e louro. Refogue 3 min.",
+      "Adicione o extrato de tomate e água suficiente para cobrir. Feche a panela e cozinhe 45 min após pegar pressão.",
+      "Abra a panela, desfie a carne grosseiramente e ajuste o molho. Se necessário, reduza em fogo alto.",
+      "Cozinhe o macarrão al dente conforme a embalagem.",
+      "Sirva o macarrão com a carne e bastante molho. Para congelar: congele só a carne com o molho, sem o macarrão.",
+    ],
+    dica:"Congele só a carne com o molho! Macarrão fica melhor cozido na hora. Na hora de servir, cozinhe o macarrão fresco e aqueça a carne.",
+  },
+  "Panqueca + carne moída": {
+    emoji:"🫔", cor:"#0369a1", porcoes:"3 pessoas",
+    tempo:"40 min", dificuldade:"Médio",
+    ingredientes:[
+      {n:"Farinha de trigo", q:"1 xícara"},
+      {n:"Leite", q:"1 xícara"},
+      {n:"Ovos", q:"2 unid."},
+      {n:"Manteiga", q:"1 col. sopa"},
+      {n:"Sal", q:"1 pitada"},
+      {n:"Carne moída", q:"400 g"},
+      {n:"Cebola e alho", q:"a gosto"},
+      {n:"Molho de tomate", q:"1 xícara"},
+      {n:"Queijo parmesão", q:"para gratinar"},
+    ],
+    preparo:[
+      "Massa: bata farinha, leite, ovos, manteiga e sal no liquidificador. Deixe descansar 15 min.",
+      "Frite as panquecas em frigideira antiaderente untada com manteiga (±2 min cada lado). Reserve.",
+      "Recheio: refogue cebola e alho, adicione a carne moída e tempere com sal, pimenta e um pouco de molho de tomate.",
+      "Recheie cada panqueca com a carne, enrole e disponha em refratário.",
+      "Cubra com molho de tomate e queijo parmesão. Gratine no forno 200°C por 15 min.",
+    ],
+    dica:"Para a massa ficar fina e uniforme: use uma concha pequena e incline a frigideira para espalhar bem.",
+  },
+  "Batata Suíça": {
+    emoji:"🥔", cor:"#d97706", porcoes:"3 pessoas",
+    tempo:"30 min", dificuldade:"Fácil",
+    ingredientes:[
+      {n:"Batata inglesa", q:"1 kg"},
+      {n:"Manteiga", q:"3 col. sopa"},
+      {n:"Queijo parmesão ralado", q:"5 col. sopa"},
+      {n:"Sal e pimenta-do-reino", q:"a gosto"},
+      {n:"Noz-moscada", q:"1 pitada"},
+    ],
+    preparo:[
+      "Rale as batatas cruas no ralo grosso. Esprema bem com as mãos para tirar o excesso de água.",
+      "Tempere com sal, pimenta e noz-moscada.",
+      "Aqueça manteiga em frigideira grande. Espalhe a batata ralada formando um disco e pressione bem.",
+      "Cozinhe em fogo médio-baixo por 12–15 min até dourar por baixo.",
+      "Vire delicadamente (use um prato para ajudar) e doure o outro lado por mais 10 min.",
+      "Polvilhe parmesão no topo antes de servir.",
+    ],
+    dica:"O segredo é tirar bem a água da batata — quanto mais seca, mais crocante fica por fora e cremosa por dentro.",
+  },
+  "Frango KF": {
+    emoji:"🍗", cor:"#0D47A1", porcoes:"5 pessoas",
+    tempo:"—", dificuldade:"—",
+    ingredientes:[],
+    preparo:[
+      "Este prato é encomendado diretamente no KF.",
+      "Ligue com antecedência para garantir a quantidade para 5 pessoas.",
+    ],
+    dica:"Compra avulsa — não requer preparo em casa.",
+  },
+  "Hambúrguer artesanal": {
+    emoji:"🍔", cor:"#0D47A1", porcoes:"5 pessoas",
+    tempo:"—", dificuldade:"—",
+    ingredientes:[
+      {n:"Hambúrguer artesanal (congelado)", q:"5 unid."},
+      {n:"Pão de hambúrguer", q:"5 unid."},
+      {n:"Queijo prato ou cheddar", q:"5 fatias"},
+      {n:"Alface, tomate, cebola", q:"a gosto"},
+      {n:"Catchup e mostarda", q:"a gosto"},
+    ],
+    preparo:[
+      "O hambúrguer já vem pronto — comprado congelado do fornecedor.",
+      "Descongele na geladeira por 12h ou deixe em temperatura ambiente por 1h.",
+      "Grelhe em frigideira quente ou grill por 4–5 min de cada lado.",
+      "Monte o pão com o hambúrguer, queijo derretido, salada e molhos.",
+    ],
+    dica:"Não pressione o hambúrguer com a espátula enquanto grela — perde o suco!",
+  },
+  "Mignon + molho": {
+    emoji:"🥩", cor:"#0D47A1", porcoes:"3 pessoas",
+    tempo:"30 min", dificuldade:"Médio",
+    ingredientes:[
+      {n:"Filé mignon", q:"600 g"},
+      {n:"Manteiga", q:"3 col. sopa"},
+      {n:"Alho", q:"3 dentes"},
+      {n:"Creme de leite", q:"1 caixa"},
+      {n:"Molho inglês", q:"2 col. sopa"},
+      {n:"Mostarda", q:"1 col. sopa"},
+      {n:"Vinho branco", q:"½ xícara"},
+      {n:"Sal e pimenta-do-reino", q:"a gosto"},
+    ],
+    preparo:[
+      "Corte o filé em medalhões de 2 cm. Tempere com sal e pimenta.",
+      "Sele em frigideira bem quente com manteiga, 2–3 min por lado. Reserve.",
+      "Na mesma frigideira, refogue o alho picado, adicione o vinho e raspe o fundo.",
+      "Adicione creme de leite, molho inglês e mostarda. Mexa em fogo baixo por 5 min.",
+      "Sirva os medalhões com o molho por cima.",
+    ],
+    dica:"Sirva com arroz branco e salada. O molho também fica ótimo com macarrão!",
+  },
+  "Barreado + arroz": {
+    emoji:"🫕", cor:"#0D47A1", porcoes:"5 pessoas",
+    tempo:"—", dificuldade:"—",
+    ingredientes:[],
+    preparo:[
+      "O Barreado é encomendado em caixa congelada do fornecedor.",
+      "Para aquecer: descongele na geladeira por 12h e aqueça em panela em fogo baixo, mexendo bem.",
+      "Sirva com arroz branco.",
+    ],
+    dica:"Prato típico paranaense — encomende com antecedência!",
+  },
+  "Frango c/ gorgonzola": {
+    emoji:"🧀", cor:"#BF360C", porcoes:"5 pessoas",
+    tempo:"35 min", dificuldade:"Fácil",
+    ingredientes:[
+      {n:"Filé de frango em cubos", q:"1,5 kg"},
+      {n:"Queijo gorgonzola", q:"200 g"},
+      {n:"Creme de leite", q:"2 caixas"},
+      {n:"Cebola", q:"1 unid."},
+      {n:"Alho", q:"3 dentes"},
+      {n:"Manteiga", q:"2 col. sopa"},
+      {n:"Sal e pimenta-do-reino", q:"a gosto"},
+      {n:"Salsinha", q:"a gosto"},
+    ],
+    preparo:[
+      "Tempere os cubos de frango com sal e pimenta. Doure em manteiga por todos os lados. Reserve.",
+      "Refogue cebola e alho na mesma panela. Adicione o frango de volta.",
+      "Adicione o creme de leite e misture bem. Cozinhe em fogo baixo por 5 min.",
+      "Adicione o gorgonzola esfarelado e mexa até derreter completamente.",
+      "Ajuste o sal, finalize com salsinha e sirva.",
+      "Para congelar: deixe esfriar, divida em porções e congele. Dura até 2 meses.",
+    ],
+    dica:"Sirva com arroz branco. O molho de gorgonzola também combina muito com macarrão!",
+  },
+  "Strogonoff": {
+    emoji:"🍲", cor:"#BF360C", porcoes:"5 pessoas",
+    tempo:"40 min", dificuldade:"Fácil",
+    ingredientes:[
+      {n:"Carne (patinho ou filé) em cubos", q:"2 kg"},
+      {n:"Cebola", q:"2 unid."},
+      {n:"Alho", q:"4 dentes"},
+      {n:"Molho de tomate", q:"1 lata"},
+      {n:"Creme de leite", q:"2 caixas"},
+      {n:"Champignon (lata)", q:"1 lata"},
+      {n:"Catchup", q:"3 col. sopa"},
+      {n:"Mostarda", q:"1 col. sopa"},
+      {n:"Molho inglês", q:"2 col. sopa"},
+      {n:"Sal, pimenta e azeite", q:"a gosto"},
+    ],
+    preparo:[
+      "Tempere a carne com sal, pimenta e molho inglês. Sele em azeite bem quente em lotes — não encha a panela.",
+      "Refogue cebola e alho no mesmo azeite. Adicione a carne selada de volta.",
+      "Adicione molho de tomate, catchup e mostarda. Cozinhe por 20 min em fogo médio.",
+      "Adicione o champignon escorrido e o creme de leite. Mexa e cozinhe mais 5 min.",
+      "Ajuste o sal. Para congelar: congele sem o creme de leite — adicione apenas ao aquecer.",
+    ],
+    dica:"Para congelar: deixe o creme de leite para adicionar na hora de servir. Fica muito mais gostoso!",
+  },
+  "Arroz + feijão + bife + batata frita": {
+    emoji:"🍽", cor:"#BF360C", porcoes:"3 pessoas",
+    tempo:"40 min", dificuldade:"Fácil",
+    ingredientes:[
+      {n:"Bife (alcatra ou contrafilé)", q:"600 g"},
+      {n:"Arroz branco", q:"2 xícaras"},
+      {n:"Feijão carioca cozido", q:"2 xícaras"},
+      {n:"Batata frita congelada", q:"400 g"},
+      {n:"Alho", q:"4 dentes"},
+      {n:"Manteiga e azeite", q:"a gosto"},
+      {n:"Sal e pimenta", q:"a gosto"},
+    ],
+    preparo:[
+      "Arroz: refogue alho em azeite, adicione o arroz, frite 2 min, adicione água fervente (proporção 1:1,5) e cozinhe tampado em fogo baixo.",
+      "Feijão: aqueça o feijão já cozido com alho e sal. Tempere com azeite e salsinha.",
+      "Batata frita: leve ao forno 220°C por 20–25 min conforme instruções da embalagem.",
+      "Bife: tempere com sal e pimenta. Frite em frigideira bem quente com um fio de azeite, 3 min por lado.",
+      "Monte o prato e sirva imediatamente.",
+    ],
+    dica:"O bife fica mais macio se você deixar em temperatura ambiente por 20 min antes de fritar.",
+  },
+  "Lasanha Osni": {
+    emoji:"🍝", cor:"#BF360C", porcoes:"5 pessoas",
+    tempo:"—", dificuldade:"—",
+    ingredientes:[],
+    preparo:[
+      "Lasanha encomendada ao Osni — congelada.",
+      "Para aquecer: descongele na geladeira por 12h.",
+      "Leve ao forno 180°C por 40–45 min coberta com papel alumínio. Retire o papel nos últimos 10 min para gratinar.",
+    ],
+    dica:"Encomende com pelo menos 3 dias de antecedência!",
+  },
+  "Espetinhos grelhados": {
+    emoji:"🍢", cor:"#4A148C", porcoes:"3 pessoas",
+    tempo:"—", dificuldade:"—",
+    ingredientes:[],
+    preparo:[
+      "Espetinhos encomendados via Espetos Curitiba / Thiago.",
+      "Grelhe em churrasqueira ou frigideira grossa em fogo alto.",
+      "Sirva com salada verde.",
+    ],
+    dica:"Confirme o pedido com Thiago com antecedência!",
+  },
+  "Carne moída / Nachos": {
+    emoji:"🌮", cor:"#4A148C", porcoes:"5 pessoas",
+    tempo:"25 min", dificuldade:"Fácil",
+    ingredientes:[
+      {n:"Carne moída", q:"800 g"},
+      {n:"Cebola", q:"1 unid."},
+      {n:"Alho", q:"3 dentes"},
+      {n:"Tomate", q:"2 unid."},
+      {n:"Páprica defumada", q:"1 col. chá"},
+      {n:"Cominho", q:"½ col. chá"},
+      {n:"Sal e pimenta", q:"a gosto"},
+      {n:"Chips de nachos", q:"2 pacotes"},
+      {n:"Cream cheese", q:"200 g"},
+    ],
+    preparo:[
+      "Refogue cebola e alho em azeite. Adicione a carne moída e cozinhe até secar.",
+      "Adicione tomate picado, páprica e cominho. Tempere com sal e pimenta. Cozinhe 10 min.",
+      "Para servir: disponha os nachos, coloque a carne por cima e regue com cream cheese.",
+      "Para congelar: congele só a carne moída temperada — os nachos sempre frescos na hora.",
+    ],
+    dica:"A carne moída temperada é a base — pode congelar e usar em várias receitas diferentes!",
+  },
+  "Carne + polenta cremosa": {
+    emoji:"🫕", cor:"#4A148C", porcoes:"3 pessoas",
+    tempo:"45 min", dificuldade:"Médio",
+    ingredientes:[
+      {n:"Músculo ou patinho em cubos", q:"600 g"},
+      {n:"Polenta instantânea", q:"250 g"},
+      {n:"Caldo de carne (tablete)", q:"2 cubos"},
+      {n:"Creme de leite", q:"1 caixa"},
+      {n:"Queijo parmesão ralado", q:"4 col. sopa"},
+      {n:"Manteiga", q:"2 col. sopa"},
+      {n:"Cebola, alho, tomate", q:"a gosto"},
+      {n:"Sal e pimenta", q:"a gosto"},
+    ],
+    preparo:[
+      "Carne: sele os cubos de carne em azeite quente. Adicione cebola e alho. Cubra com água e caldo de carne. Cozinhe na pressão por 40 min.",
+      "Retire a carne e reduza o molho em fogo alto até encorpar. Reserve.",
+      "Polenta: ferva 1 litro de água com sal. Adicione a polenta instantânea mexendo sempre até engrossar (±5 min).",
+      "Incorpore manteiga, creme de leite e parmesão à polenta. Ajuste o sal.",
+      "Sirva a polenta cremosa com a carne e o molho por cima.",
+    ],
+    dica:"A polenta cremosa endurece rápido — sirva imediatamente! Para cremosidade extra, adicione mais creme de leite.",
+  },
+  "Carbonara c/ frango": {
+    emoji:"🍝", cor:"#4A148C", porcoes:"3 pessoas",
+    tempo:"30 min", dificuldade:"Médio",
+    ingredientes:[
+      {n:"Macarrão (talharim ou fettuccine)", q:"500 g"},
+      {n:"Peito de frango em tiras", q:"500 g"},
+      {n:"Bacon em cubos", q:"200 g"},
+      {n:"Gemas de ovo", q:"4 unid."},
+      {n:"Creme de leite", q:"1 caixa"},
+      {n:"Queijo parmesão ralado", q:"100 g"},
+      {n:"Alho", q:"3 dentes"},
+      {n:"Sal e pimenta-do-reino", q:"a gosto"},
+    ],
+    preparo:[
+      "Cozinhe o macarrão al dente. Guarde 1 xícara da água do cozimento.",
+      "Frite o bacon até crocante. Reserve. Na mesma frigideira, doure o frango em tiras com alho, sal e pimenta.",
+      "Misture gemas com creme de leite e metade do parmesão. Tempere com pimenta.",
+      "Com o fogo desligado, misture o macarrão quente ao frango e bacon. Adicione o molho de gema mexendo rápido.",
+      "Se necessário, adicione um pouco da água do macarrão para dar cremosidade.",
+      "Finalize com parmesão e pimenta preta. Sirva imediatamente.",
+    ],
+    dica:"O segredo da carbonara é nunca colocar o molho de gema com a panela no fogo — cozinha demais e vira omelete!",
+  },
+  "Fricassê + calabresa": {
+    emoji:"🍗", cor:"#1A5276", porcoes:"5 pessoas",
+    tempo:"—", dificuldade:"—",
+    ingredientes:[],
+    preparo:[
+      "Este prato é o mesmo fricassê preparado na Semana 1 — porção congelada.",
+      "Descongele na geladeira desde a véspera.",
+      "Aqueça em panela em fogo baixo com um pouco de água, mexendo sempre.",
+    ],
+    dica:"Dica: descongele na geladeira com 12–24h de antecedência para manter a textura.",
+  },
+  "Carne ao forno / Carneiro": {
+    emoji:"🍖", cor:"#1A5276", porcoes:"3 pessoas",
+    tempo:"2h", dificuldade:"Médio",
+    ingredientes:[
+      {n:"Carne ao forno ou carneiro", q:"700 g"},
+      {n:"Alho", q:"5 dentes"},
+      {n:"Azeite", q:"4 col. sopa"},
+      {n:"Molho inglês", q:"2 col. sopa"},
+      {n:"Mostarda", q:"1 col. sopa"},
+      {n:"Alecrim e tomilho", q:"a gosto"},
+      {n:"Sal grosso e pimenta", q:"a gosto"},
+      {n:"Batata e cebola (opcional)", q:"para assar junto"},
+    ],
+    preparo:[
+      "Marine a carne por 1h ou de véspera: misture alho, azeite, molho inglês, mostarda, ervas, sal e pimenta.",
+      "Coloque em assadeira com batatas e cebolas ao redor se desejar.",
+      "Cubra com papel alumínio e leve ao forno 180°C por 1h30.",
+      "Retire o alumínio e aumente para 220°C por mais 20 min para dourar.",
+      "Deixe descansar 10 min antes de fatiar.",
+    ],
+    dica:"Marinade de véspera faz toda a diferença — a carne absorve muito mais sabor!",
+  },
+  "Risoto + carne": {
+    emoji:"🍚", cor:"#1A5276", porcoes:"3 pessoas",
+    tempo:"45 min", dificuldade:"Médio",
+    ingredientes:[
+      {n:"Arroz arbóreo", q:"300 g"},
+      {n:"Filé ou alcatra em tiras", q:"500 g"},
+      {n:"Caldo de carne quente", q:"1 litro"},
+      {n:"Vinho branco seco", q:"½ xícara"},
+      {n:"Cebola", q:"1 unid."},
+      {n:"Alho", q:"2 dentes"},
+      {n:"Manteiga", q:"3 col. sopa"},
+      {n:"Queijo parmesão ralado", q:"100 g"},
+      {n:"Sal e pimenta", q:"a gosto"},
+    ],
+    preparo:[
+      "Doure a carne em tiras com azeite, sal e pimenta. Reserve.",
+      "Refogue cebola e alho em manteiga. Adicione o arroz arbóreo e frite por 2 min.",
+      "Adicione o vinho branco e mexa até evaporar.",
+      "Adicione o caldo quente concha por concha, mexendo sempre, esperando absorver antes de cada adição. Leva ±20 min.",
+      "Quando o arroz estiver al dente, desligue o fogo e incorpore manteiga e parmesão (mantecatura).",
+      "Sirva com a carne por cima e parmesão extra.",
+    ],
+    dica:"Nunca pare de mexer o risoto! E o caldo precisa estar quente — caldo frio interrompe o cozimento.",
+  },
+  "Empadão": {
+    emoji:"🥧", cor:"#1A5276", porcoes:"3 pessoas",
+    tempo:"1h", dificuldade:"Médio",
+    ingredientes:[
+      {n:"Massa podre ou folhada", q:"500 g"},
+      {n:"Frango desfiado cozido", q:"600 g"},
+      {n:"Creme de leite", q:"1 caixa"},
+      {n:"Milho e ervilha (lata)", q:"1 lata cada"},
+      {n:"Cebola e alho", q:"a gosto"},
+      {n:"Azeitona preta", q:"a gosto"},
+      {n:"Sal, pimenta e salsinha", q:"a gosto"},
+      {n:"Gema para pincelar", q:"1 unid."},
+    ],
+    preparo:[
+      "Recheio: refogue cebola e alho, adicione o frango desfiado, milho, ervilha e azeitona. Tempere bem.",
+      "Adicione creme de leite e misture. Cozinhe 5 min até encorpar. Deixe esfriar.",
+      "Forre uma forma com a massa, deixando sobrar pelas bordas.",
+      "Coloque o recheio e cubra com mais massa. Feche as bordas apertando bem.",
+      "Pincele com gema e leve ao forno 180°C por 35–40 min até dourar.",
+    ],
+    dica:"Deixe o recheio esfriar antes de montar — recheio quente amolece a massa crua.",
+  },
+};
+
+// ============================
+// DADOS DAS SEMANAS
 // ============================
 var SEMANAS = [
   { id:1, cor:"#880E4F", titulo:"Semana 1", sub:"Lista geral + compras da semana 1",
@@ -260,6 +769,7 @@ var LISTA_GERAL = [
 // ============================
 var view = 'home';
 var semAtiva = null;
+var receitaAtiva = null;
 var checked = {};
 var customItems = {};
 var livreitems = [];
@@ -267,9 +777,6 @@ var isOnline = false;
 var editingKey = null;
 var editingLivreId = null;
 
-// ============================
-// TOAST
-// ============================
 function showToast(msg) {
   var t = document.getElementById('toast');
   t.textContent = msg;
@@ -279,44 +786,34 @@ function showToast(msg) {
 }
 
 // ============================
-// FIREBASE OPS
+// FIREBASE
 // ============================
 function saveChecked() {
-  db.collection('cardapio').doc('checked').set({ checked: checked })
-    .catch(function(){ showToast('Erro ao salvar ⚠️'); });
+  db.collection('cardapio').doc('checked').set({ checked: checked }).catch(function(){ showToast('Erro ao salvar ⚠️'); });
 }
 function saveCustom() {
   db.collection('cardapio').doc('items').set({ items: customItems }).catch(function(){});
 }
 function addLivreItem(name, qty) {
-  db.collection('lista_livre').add({ name: name, qty: qty, done: false, createdAt: Date.now() })
-    .catch(function(){ showToast('Erro ao adicionar ⚠️'); });
+  db.collection('lista_livre').add({ name:name, qty:qty, done:false, createdAt:Date.now() }).catch(function(){ showToast('Erro ⚠️'); });
 }
-function updateLivreItem(id, data) {
-  db.collection('lista_livre').doc(id).update(data).catch(function(){});
-}
-function deleteLivreItem(id) {
-  db.collection('lista_livre').doc(id).delete().catch(function(){});
-}
+function updateLivreItem(id, data) { db.collection('lista_livre').doc(id).update(data).catch(function(){}); }
+function deleteLivreItem(id) { db.collection('lista_livre').doc(id).delete().catch(function(){}); }
 
 function initSync() {
   db.collection('cardapio').doc('checked').onSnapshot(function(snap) {
     if (snap.exists) checked = snap.data().checked || {};
     isOnline = true; render();
   }, function(e) {
-    console.error(e);
     isOnline = false;
-    document.getElementById('app').innerHTML =
-      '<div class="error-box">⚠️ Erro ao conectar com o servidor.<br>Verifique sua internet e as regras do Firestore.<br><br><small>' + e.message + '</small></div>';
+    document.getElementById('app').innerHTML = '<div class="error-box">⚠️ Erro ao conectar.<br>Verifique sua internet e as regras do Firestore.<br><small>' + e.message + '</small></div>';
   });
-
   db.collection('cardapio').doc('items').onSnapshot(function(snap) {
     if (snap.exists) customItems = snap.data().items || {};
     render();
   }, function(){});
-
   db.collection('lista_livre').orderBy('createdAt').onSnapshot(function(snap) {
-    livreitems = snap.docs.map(function(d){ return Object.assign({ id: d.id }, d.data()); });
+    livreitems = snap.docs.map(function(d){ return Object.assign({ id:d.id }, d.data()); });
     render();
   }, function(){});
 }
@@ -324,24 +821,23 @@ function initSync() {
 // ============================
 // HELPERS
 // ============================
-function ik(sid, tipo, idx) { return 's' + sid + '_' + tipo + '_' + idx; }
+function ik(sid, tipo, idx) { return 's'+sid+'_'+tipo+'_'+idx; }
 function resolve(base, key) { return customItems[key] ? Object.assign({}, base, customItems[key]) : base; }
 
 function getAllKeys(sem) {
   var out = [];
   if (sem.lote)   sem.lote.forEach(function(_,i){ out.push(ik(sem.id,'lote',i)); });
   if (sem.desc)   sem.desc.forEach(function(_,i){ out.push(ik(sem.id,'desc',i)); });
-  if (sem.ind)    sem.ind.forEach(function(_,i){  out.push(ik(sem.id,'ind',i)); });
+  if (sem.ind)    sem.ind.forEach(function(_,i){ out.push(ik(sem.id,'ind',i)); });
   if (sem.fresco) sem.fresco.forEach(function(_,i){ out.push(ik(sem.id,'fresco',i)); });
-  if (sem.avulsa) sem.avulsa.forEach(function(ai){ out.push('av_' + ai); });
-  if (sem.id === 1) LISTA_GERAL.forEach(function(cat,ci){ cat.itens.forEach(function(_,ii){ out.push('g'+ci+'_'+ii); }); });
+  if (sem.avulsa) sem.avulsa.forEach(function(ai){ out.push('av_'+ai); });
+  if (sem.id===1) LISTA_GERAL.forEach(function(cat,ci){ cat.itens.forEach(function(_,ii){ out.push('g'+ci+'_'+ii); }); });
   return out;
 }
-
 function getProgress(sem) {
   var keys = getAllKeys(sem);
   var done = keys.filter(function(k){ return checked[k]; }).length;
-  return { done: done, total: keys.length, pct: keys.length ? Math.round(done/keys.length*100) : 0 };
+  return { done:done, total:keys.length, pct:keys.length ? Math.round(done/keys.length*100) : 0 };
 }
 
 // ============================
@@ -349,314 +845,337 @@ function getProgress(sem) {
 // ============================
 function render() {
   var app = document.getElementById('app');
-  if      (view === 'home')     app.innerHTML = renderHome();
-  else if (view === 'lista')    app.innerHTML = renderLista();
-  else if (view === 'cardapio') app.innerHTML = renderCardapio();
-  else if (view === 'livre')    app.innerHTML = renderLivre();
+  if      (view==='home')     app.innerHTML = renderHome();
+  else if (view==='lista')    app.innerHTML = renderLista();
+  else if (view==='cardapio') app.innerHTML = renderCardapio();
+  else if (view==='livre')    app.innerHTML = renderLivre();
+  else if (view==='receita')  app.innerHTML = renderReceita();
   bindEvents();
 }
 
-function syncDot() {
-  return '<div class="sync-dot ' + (isOnline ? 'online' : '') + '"></div>';
-}
+function syncDot() { return '<div class="sync-dot '+(isOnline?'online':'')+'"></div>'; }
 
 function bottomTabs(active) {
-  var tabs = [
-    { id:'home',     icon:'🛒', label:'Compras'    },
-    { id:'cardapio', icon:'📅', label:'Cardápio'   },
-    { id:'livre',    icon:'📝', label:'Lista livre' }
-  ];
-  return '<div class="bottom-tabs">' + tabs.map(function(t){
-    return '<button class="btab ' + (active===t.id?'active':'') + '" data-goto="' + t.id + '">' +
-      '<div class="btab-icon">' + t.icon + '</div><div>' + t.label + '</div></button>';
-  }).join('') + '</div>';
+  var tabs = [{id:'home',icon:'🛒',label:'Compras'},{id:'cardapio',icon:'📅',label:'Cardápio'},{id:'livre',icon:'📝',label:'Lista livre'}];
+  return '<div class="bottom-tabs">'+tabs.map(function(t){
+    return '<button class="btab '+(active===t.id?'active':'')+'" data-goto="'+t.id+'"><div class="btab-icon">'+t.icon+'</div><div>'+t.label+'</div></button>';
+  }).join('')+'</div>';
 }
 
 // ---- HOME ----
 function renderHome() {
   var btns = SEMANAS.map(function(sem) {
     var p = getProgress(sem);
-    return '<button class="sem-btn" data-goto="lista" data-sem="' + sem.id + '">' +
-      '<div style="display:flex;align-items:center;gap:11px">' +
-        '<div class="sem-dot" style="background:' + sem.cor + '">' + sem.id + '</div>' +
-        '<div>' +
-          '<div class="sem-btn-title">' + sem.titulo + '</div>' +
-          '<div class="sem-btn-sub">' + (sem.id===1?'Lista geral + compras da semana 1':sem.sub) + '</div>' +
-          '<div class="progress-bar"><div class="progress-fill" style="width:' + p.pct + '%;background:' + sem.cor + '"></div></div>' +
-        '</div>' +
-      '</div>' +
-      '<div style="display:flex;flex-direction:column;align-items:flex-end;gap:5px">' +
-        '<div class="sem-progress-pill" style="' + (p.pct===100?'background:#dcfce7;color:#15803d':'') + '">' + p.done + '/' + p.total + '</div>' +
-        '<span style="font-size:20px;color:#ccc">›</span>' +
-      '</div>' +
+    return '<button class="sem-btn" data-goto="lista" data-sem="'+sem.id+'">'+
+      '<div style="display:flex;align-items:center;gap:11px">'+
+        '<div class="sem-dot" style="background:'+sem.cor+'">'+sem.id+'</div>'+
+        '<div>'+
+          '<div class="sem-btn-title">'+sem.titulo+'</div>'+
+          '<div class="sem-btn-sub">'+(sem.id===1?'Lista geral + compras da semana 1':sem.sub)+'</div>'+
+          '<div class="progress-bar"><div class="progress-fill" style="width:'+p.pct+'%;background:'+sem.cor+'"></div></div>'+
+        '</div>'+
+      '</div>'+
+      '<div style="display:flex;flex-direction:column;align-items:flex-end;gap:5px">'+
+        '<div class="sem-progress-pill" style="'+(p.pct===100?'background:#dcfce7;color:#15803d':'')+'">'+(p.done)+'/'+p.total+'</div>'+
+        '<span style="font-size:20px;color:#ccc">›</span>'+
+      '</div>'+
     '</button>';
   }).join('');
-
-  return '<div class="nav"><div style="flex:1">' +
-      '<div class="nav-title" style="display:flex;align-items:center;gap:8px">🍽 Cardápio & Compras ' + syncDot() + '</div>' +
-      '<div class="nav-sub">6 semanas • Família • Raffa</div></div></div>' +
-    '<div class="page">' +
-      '<div class="page-title">Compras 🛒</div>' +
-      '<p class="page-sub">Toque na semana para ver e marcar</p>' +
-      btns +
-      '<button class="sem-btn" data-goto="avulsas" style="margin-top:4px">' +
-        '<div style="display:flex;align-items:center;gap:11px">' +
-          '<div class="sem-dot" style="background:#2c2c2a">📦</div>' +
-          '<div><div class="sem-btn-title">Compras avulsas</div><div class="sem-btn-sub">KF, Osni, Barreado, Thiago</div></div>' +
-        '</div>' +
-        '<span style="font-size:20px;color:#ccc">›</span>' +
-      '</button>' +
-    '</div>' + bottomTabs('home');
+  return '<div class="nav"><div style="flex:1">'+
+    '<div class="nav-title" style="display:flex;align-items:center;gap:8px">🍽 Cardápio & Compras '+syncDot()+'</div>'+
+    '<div class="nav-sub">6 semanas • Família • Raffa</div></div></div>'+
+    '<div class="page"><div class="page-title">Compras 🛒</div><p class="page-sub">Toque na semana para ver e marcar</p>'+
+    btns+
+    '<button class="sem-btn" data-goto="avulsas" style="margin-top:4px">'+
+      '<div style="display:flex;align-items:center;gap:11px">'+
+        '<div class="sem-dot" style="background:#2c2c2a">📦</div>'+
+        '<div><div class="sem-btn-title">Compras avulsas</div><div class="sem-btn-sub">KF, Osni, Barreado, Thiago</div></div>'+
+      '</div><span style="font-size:20px;color:#ccc">›</span></button>'+
+    '</div>'+bottomTabs('home');
 }
 
 // ---- CHECK ROW ----
 function checkRow(key, item) {
   var ck = checked[key];
   var isEd = editingKey === key;
-  var row = '<div class="check-item' + (ck?' done':'') + '">' +
-    '<div class="checkbox' + (ck?' checked':'') + '" data-toggle="' + key + '">✓</div>' +
-    '<div class="item-info">' +
-      '<div class="item-name">' + item.n + '</div>' +
-      (item.d ? '<div class="item-detail">' + item.d + '</div>' : '') +
-    '</div>' +
-    '<button class="item-qty" data-edit="' + key + '">' + item.q + '</button>' +
-    '<button class="edit-btn" data-editfull="' + key + '">✏️</button>' +
+  var row = '<div class="check-item'+(ck?' done':'')+'">'+
+    '<div class="checkbox'+(ck?' checked':'')+'" data-toggle="'+key+'">✓</div>'+
+    '<div class="item-info">'+
+      '<div class="item-name">'+item.n+'</div>'+
+      (item.d?'<div class="item-detail">'+item.d+'</div>':'')+
+    '</div>'+
+    '<button class="qty-pill" data-edit="'+key+'">'+item.q+'</button>'+
+    '<button class="edit-btn" data-editfull="'+key+'">✏️</button>'+
   '</div>';
   if (!isEd) return row;
-  return row +
-    '<div class="edit-row">' +
-      '<input class="edit-input" id="ei-name" value="' + item.n.replace(/"/g,'&quot;') + '" placeholder="Nome">' +
-      '<input class="edit-qty" id="ei-qty" value="' + item.q.replace(/"/g,'&quot;') + '" placeholder="Qtd.">' +
-      '<button class="save-btn" data-saveedit="' + key + '">Salvar</button>' +
-      '<button class="cancel-btn" data-canceledit="1">✕</button>' +
-    '</div>';
+  return row+'<div class="edit-row">'+
+    '<input class="edit-input" id="ei-name" value="'+item.n.replace(/"/g,'&quot;')+'" placeholder="Nome">'+
+    '<input class="edit-qty" id="ei-qty" value="'+item.q.replace(/"/g,'&quot;')+'" placeholder="Qtd.">'+
+    '<button class="save-btn" data-saveedit="'+key+'">Salvar</button>'+
+    '<button class="cancel-btn" data-canceledit="1">✕</button>'+
+  '</div>';
 }
 
 function bloco(titulo, cls, itens, tipo, semId, bg) {
-  if (!itens || !itens.length) return '';
-  var hdr = bg ? 'style="background:' + bg + ';color:#fff"' : '';
-  var rows = itens.map(function(base, i) {
-    var key = ik(semId, tipo, i);
-    return checkRow(key, resolve(base, key));
-  }).join('');
-  return '<div class="block-card"><div class="block-hdr ' + cls + '" ' + hdr + '>' + titulo + '</div>' + rows + '</div>';
+  if (!itens||!itens.length) return '';
+  var hdr = bg?'style="background:'+bg+';color:#fff"':'';
+  var rows = itens.map(function(base,i){ var key=ik(semId,tipo,i); return checkRow(key, resolve(base,key)); }).join('');
+  return '<div class="block-card"><div class="block-hdr '+cls+'" '+hdr+'>'+titulo+'</div>'+rows+'</div>';
 }
 
 // ---- LISTA ----
 function renderLista() {
-  if (semAtiva === 'avulsas') return renderAvulsas();
-  var sem = SEMANAS.filter(function(s){ return s.id === semAtiva; })[0];
+  if (semAtiva==='avulsas') return renderAvulsas();
+  var sem = SEMANAS.filter(function(s){ return s.id===semAtiva; })[0];
   var p = getProgress(sem);
-
   var avBloco = '';
   if (sem.avulsa) {
-    avBloco = '<div class="block-card"><div class="block-hdr bl-avulsa">📦 Compras avulsas (fora do mercado)</div>' +
-      sem.avulsa.map(function(ai) {
-        var key = 'av_' + ai;
-        return checkRow(key, resolve(AVULSAS[ai], key));
-      }).join('') + '</div>';
+    avBloco = '<div class="block-card"><div class="block-hdr bl-avulsa">📦 Compras avulsas</div>'+
+      sem.avulsa.map(function(ai){ var key='av_'+ai; return checkRow(key, resolve(AVULSAS[ai],key)); }).join('')+'</div>';
   }
-
   var geralBloco = '';
-  if (sem.id === 1) {
-    geralBloco = LISTA_GERAL.map(function(cat, ci) {
-      var rows = cat.itens.map(function(base, ii) {
-        var key = 'g' + ci + '_' + ii;
-        return checkRow(key, resolve(base, key));
-      }).join('');
-      return '<div class="block-card"><div class="block-hdr" style="background:' + cat.bg + ';color:#fff">' + cat.cat + '</div>' + rows + '</div>';
+  if (sem.id===1) {
+    geralBloco = LISTA_GERAL.map(function(cat,ci){
+      var rows = cat.itens.map(function(base,ii){ var key='g'+ci+'_'+ii; return checkRow(key, resolve(base,key)); }).join('');
+      return '<div class="block-card"><div class="block-hdr" style="background:'+cat.bg+';color:#fff">'+cat.cat+'</div>'+rows+'</div>';
     }).join('');
   }
-
-  return '<div class="nav">' +
-      '<button class="nav-back" data-goto="home">‹</button>' +
-      '<div style="flex:1"><div class="nav-title">' + sem.titulo + '</div>' +
-      '<div class="nav-sub">' + (sem.id===1?'Lista geral + semana 1':sem.sub) + '</div></div>' +
-      syncDot() + '</div>' +
-    '<div class="lista-page">' +
-      '<div class="lista-header">' +
-        '<div class="lista-dot" style="background:' + sem.cor + '">' + sem.id + '</div>' +
-        '<div style="flex:1">' +
-          '<div style="font-size:15px;font-weight:700">' + (sem.id===1?'Compra inicial + semana 1':'Lista de compras') + '</div>' +
-          '<div class="progress-bar" style="width:100%;margin-top:6px"><div class="progress-fill" style="width:' + p.pct + '%;background:' + sem.cor + '"></div></div>' +
-          '<div class="progress-info">' + p.done + ' de ' + p.total + ' itens · ' + p.pct + '%</div>' +
-        '</div>' +
-      '</div>' +
-      (sem.id===1 ? '<div style="background:#FFF8E1;border:1px solid #FDE68A;border-radius:12px;padding:10px 13px;margin-bottom:10px;font-size:12px;color:#92400e;line-height:1.5"><strong>🧺 Compra inicial completa</strong><br>Despensa das 6 semanas + carnes e frescos da semana 1.</div>' : '') +
-      (sem.id===1 ? '<div class="section-label">Itens gerais — despensa das 6 semanas</div>' : '') +
-      geralBloco +
-      (sem.id===1 ? '<div class="section-label">Carnes e frescos da semana 1</div>' : '') +
-      bloco('❄ Preparar em lote (5p — congelar metade)', 'bl-lote', sem.lote, 'lote', sem.id) +
-      bloco('↩ Descongelar receita pronta', 'bl-desc', sem.desc, 'desc', sem.id) +
-      bloco('🧊 Industrializados congelados', 'bl-ind', sem.ind, 'ind', sem.id) +
-      bloco('🛒 Comprar frescos (3 pessoas)', 'bl-fresh', sem.fresco, 'fresco', sem.id) +
-      avBloco +
-      '<button class="reset-btn" data-reset="' + sem.id + '">🔄 Limpar marcações desta semana</button>' +
-    '</div>' + bottomTabs('home');
+  return '<div class="nav"><button class="nav-back" data-goto="home">‹</button>'+
+    '<div style="flex:1"><div class="nav-title">'+sem.titulo+'</div>'+
+    '<div class="nav-sub">'+(sem.id===1?'Lista geral + semana 1':sem.sub)+'</div></div>'+syncDot()+'</div>'+
+    '<div class="lista-page">'+
+      '<div class="lista-header">'+
+        '<div class="lista-dot" style="background:'+sem.cor+'">'+sem.id+'</div>'+
+        '<div style="flex:1">'+
+          '<div style="font-size:15px;font-weight:700">'+(sem.id===1?'Compra inicial + semana 1':'Lista de compras')+'</div>'+
+          '<div class="progress-bar" style="width:100%;margin-top:6px"><div class="progress-fill" style="width:'+p.pct+'%;background:'+sem.cor+'"></div></div>'+
+          '<div class="progress-info">'+p.done+' de '+p.total+' itens · '+p.pct+'%</div>'+
+        '</div>'+
+      '</div>'+
+      (sem.id===1?'<div style="background:#FFF8E1;border:1px solid #FDE68A;border-radius:12px;padding:10px 13px;margin-bottom:10px;font-size:12px;color:#92400e;line-height:1.5"><strong>🧺 Compra inicial completa</strong><br>Despensa das 6 semanas + carnes e frescos da semana 1.</div>':'')+
+      (sem.id===1?'<div class="section-label">Itens gerais — despensa das 6 semanas</div>':'')+
+      geralBloco+
+      (sem.id===1?'<div class="section-label">Carnes e frescos da semana 1</div>':'')+
+      bloco('❄ Preparar em lote (5p — congelar metade)','bl-lote',sem.lote,'lote',sem.id)+
+      bloco('↩ Descongelar receita pronta','bl-desc',sem.desc,'desc',sem.id)+
+      bloco('🧊 Industrializados congelados','bl-ind',sem.ind,'ind',sem.id)+
+      bloco('🛒 Comprar frescos (3 pessoas)','bl-fresh',sem.fresco,'fresco',sem.id)+
+      avBloco+
+      '<button class="reset-btn" data-reset="'+sem.id+'">🔄 Limpar marcações desta semana</button>'+
+    '</div>'+bottomTabs('home');
 }
 
 function renderAvulsas() {
-  var rows = AVULSAS.map(function(base, i) {
-    var key = 'av_' + i;
-    return checkRow(key, resolve(base, key));
-  }).join('');
-  return '<div class="nav"><button class="nav-back" data-goto="home">‹</button>' +
-    '<div style="flex:1"><div class="nav-title">Compras avulsas</div><div class="nav-sub">Fora do mercado</div></div>' + syncDot() + '</div>' +
-    '<div class="lista-page"><div class="block-card"><div class="block-hdr bl-avulsa">📦 Encomendar / Buscar</div>' + rows + '</div>' +
-    '<button class="reset-btn" data-reset-avulsas="1">🔄 Limpar marcações</button></div>' + bottomTabs('home');
+  var rows = AVULSAS.map(function(base,i){ var key='av_'+i; return checkRow(key, resolve(base,key)); }).join('');
+  return '<div class="nav"><button class="nav-back" data-goto="home">‹</button>'+
+    '<div style="flex:1"><div class="nav-title">Compras avulsas</div><div class="nav-sub">Fora do mercado</div></div>'+syncDot()+'</div>'+
+    '<div class="lista-page"><div class="block-card"><div class="block-hdr bl-avulsa">📦 Encomendar / Buscar</div>'+rows+'</div>'+
+    '<button class="reset-btn" data-reset-avulsas="1">🔄 Limpar marcações</button></div>'+bottomTabs('home');
 }
 
 // ---- CARDÁPIO ----
-function renderCardapio() {
+function mealCell(nome, cls) {
   var bl = '<span class="badge badge-lote">❄</span>';
   var bd = '<span class="badge badge-desc">↩</span>';
+  var badges = {'Fricassê de frango + calabresa':bl,'Escondidinho + carne moída':bl,'Carne de panela + macarrão':bl,
+    'Frango KF':bl,'Hambúrguer artesanal':bl,'Barreado + arroz':bl,'Frango c/ gorgonzola':bl,
+    'Strogonoff':bl,'Lasanha Osni':bl,'Carne moída / Nachos':bl,'Fricassê + calabresa':bd};
+  var badge = badges[nome]||'';
+  return '<td><div class="meal '+cls+'" data-receita="'+nome+'">'+
+    '<span class="meal-name">'+nome+'</span>'+badge+
+    '<span class="meal-tap">👆 ver receita</span>'+
+  '</div></td>';
+}
+
+function renderCardapio() {
   var rows = SEMANAS.map(function(sem) {
-    var segBadge = (sem.lote && sem.id !== 2 && sem.id !== 5) ? (sem.id===6 ? bd : bl) : '';
-    var terBadge = (sem.lote && sem.ter !== 'Rosbife' && !sem.ter.includes('Carneiro')) ? bl : '';
-    var quiBadge = sem.qui.includes('Escondidinho') ? bl : '';
-    var sexBadge = (sem.sex.includes('Barreado') || sem.sex.includes('Lasanha')) ? bl : '';
-    return '<tr>' +
-      '<td class="td-label">S' + sem.id + '</td>' +
-      '<td><div class="meal meal-zero"><span class="meal-name">' + sem.seg + '</span>' + segBadge + '</div></td>' +
-      '<td><div class="meal meal-zero"><span class="meal-name">' + sem.ter + '</span>' + terBadge + '</div></td>' +
-      '<td><div class="meal meal-inter"><span class="meal-name">' + sem.qui + '</span>' + quiBadge + '</div></td>' +
-      '<td><div class="meal meal-livre"><span class="meal-name">' + sem.sex + '</span>' + sexBadge + '</div></td>' +
+    return '<tr>'+
+      '<td class="td-label">S'+sem.id+'</td>'+
+      mealCell(sem.seg,'meal-zero')+
+      mealCell(sem.ter,'meal-zero')+
+      mealCell(sem.qui,'meal-inter')+
+      mealCell(sem.sex,'meal-livre')+
     '</tr>';
   }).join('');
+  return '<div class="nav"><div style="flex:1"><div class="nav-title">📅 Cardápio completo</div><div class="nav-sub">Toque em um prato para ver a receita</div></div></div>'+
+    '<div class="cal-wrap"><table><colgroup><col style="width:34px"><col><col><col><col></colgroup>'+
+    '<thead><tr><th style="background:transparent"></th>'+
+    '<th class="ch ch-zero">Seg<br><span style="font-weight:400;font-size:9px">0 carbo</span></th>'+
+    '<th class="ch ch-zero">Ter<br><span style="font-weight:400;font-size:9px">0 carbo</span></th>'+
+    '<th class="ch ch-inter">Qui<br><span style="font-weight:400;font-size:9px">inter.</span></th>'+
+    '<th class="ch ch-livre">Sex<br><span style="font-weight:400;font-size:9px">livre</span></th>'+
+    '</tr></thead><tbody>'+rows+'</tbody></table></div>'+
+    '<div class="legend">'+
+    '<div class="leg"><div class="leg-dot" style="background:#1d4ed8"></div>❄ lote = preparar 5p, congelar metade</div>'+
+    '<div class="leg"><div class="leg-dot" style="background:#15803d"></div>↩ descongelar receita pronta</div>'+
+    '</div>'+bottomTabs('cardapio');
+}
 
-  return '<div class="nav"><div style="flex:1"><div class="nav-title">📅 Cardápio completo</div></div></div>' +
-    '<div class="cal-wrap"><table><colgroup><col style="width:34px"><col><col><col><col></colgroup>' +
-    '<thead><tr><th style="background:transparent"></th>' +
-    '<th class="ch ch-zero">Seg<br><span style="font-weight:400;font-size:9px">0 carbo</span></th>' +
-    '<th class="ch ch-zero">Ter<br><span style="font-weight:400;font-size:9px">0 carbo</span></th>' +
-    '<th class="ch ch-inter">Qui<br><span style="font-weight:400;font-size:9px">inter.</span></th>' +
-    '<th class="ch ch-livre">Sex<br><span style="font-weight:400;font-size:9px">livre</span></th>' +
-    '</tr></thead><tbody>' + rows + '</tbody></table></div>' +
-    '<div class="legend">' +
-    '<div class="leg"><div class="leg-dot" style="background:#1d4ed8"></div>❄ lote = preparar 5p, congelar metade</div>' +
-    '<div class="leg"><div class="leg-dot" style="background:#15803d"></div>↩ descongelar receita pronta</div>' +
-    '</div>' + bottomTabs('cardapio');
+// ---- RECEITA ----
+function renderReceita() {
+  var r = RECEITAS[receitaAtiva];
+  if (!r) return '<div class="nav"><button class="nav-back" data-goto="cardapio">‹</button><div class="nav-title">Receita</div></div><div class="page"><p>Receita não encontrada.</p></div>';
+
+  var ings = '';
+  if (r.ingredientes && r.ingredientes.length) {
+    ings = '<div class="receita-card">'+
+      '<div class="receita-card-title">🛒 Ingredientes</div>'+
+      r.ingredientes.map(function(ing){
+        return '<div class="ing-item"><span class="ing-nome">'+ing.n+'</span><span class="ing-qty">'+ing.q+'</span></div>';
+      }).join('')+
+    '</div>';
+  }
+
+  var cor = r.cor || '#1a1a1a';
+  var steps = r.preparo.map(function(step, i){
+    return '<div class="prep-step">'+
+      '<div class="step-num" style="background:'+cor+'">'+(i+1)+'</div>'+
+      '<div class="step-txt">'+step+'</div>'+
+    '</div>';
+  }).join('');
+
+  var info = '';
+  if (r.tempo !== '—') {
+    info = '<div style="display:flex;gap:12px;justify-content:center;margin-top:10px">'+
+      '<div style="background:rgba(255,255,255,.2);border-radius:10px;padding:6px 14px;font-size:12px;color:#fff;font-weight:600">⏱ '+r.tempo+'</div>'+
+      '<div style="background:rgba(255,255,255,.2);border-radius:10px;padding:6px 14px;font-size:12px;color:#fff;font-weight:600">👥 '+r.porcoes+'</div>'+
+      '<div style="background:rgba(255,255,255,.2);border-radius:10px;padding:6px 14px;font-size:12px;color:#fff;font-weight:600">📊 '+r.dificuldade+'</div>'+
+    '</div>';
+  }
+
+  return '<div class="nav"><button class="nav-back" data-goto="cardapio">‹</button>'+
+    '<div style="flex:1"><div class="nav-title">Receita</div><div class="nav-sub">'+receitaAtiva+'</div></div></div>'+
+    '<div class="receita-page">'+
+      '<div class="receita-hero" style="background:'+cor+'">'+
+        '<div class="receita-emoji">'+r.emoji+'</div>'+
+        '<div class="receita-titulo">'+receitaAtiva+'</div>'+
+        info+
+      '</div>'+
+      ings+
+      '<div class="receita-card">'+
+        '<div class="receita-card-title">👨‍🍳 Modo de preparo</div>'+
+        steps+
+      '</div>'+
+      (r.dica?'<div class="tip-box">💡 <strong>Dica:</strong> '+r.dica+'</div>':'')+
+    '</div>'+bottomTabs('cardapio');
 }
 
 // ---- LISTA LIVRE ----
 function renderLivre() {
   var doneCnt = livreitems.filter(function(i){ return i.done; }).length;
-  var rows = livreitems.length === 0
+  var rows = livreitems.length===0
     ? '<div class="empty-state"><div class="big">🛍️</div><p>Lista vazia.<br>Adicione itens acima!</p></div>'
     : livreitems.map(function(item) {
-        var isEd = editingLivreId === item.id;
-        if (isEd) return '<div class="free-item">' +
-          '<div class="checkbox' + (item.done?' checked':'') + '" data-livre-toggle="' + item.id + '">✓</div>' +
-          '<input class="free-name-input" id="lv-n-' + item.id + '" value="' + item.name.replace(/"/g,'&quot;') + '">' +
-          '<input class="edit-qty" id="lv-q-' + item.id + '" value="' + (item.qty||'').replace(/"/g,'&quot;') + '" placeholder="Qtd." style="width:70px">' +
-          '<button class="save-btn" data-livre-save="' + item.id + '">OK</button>' +
-          '<button class="cancel-btn" data-livre-cancel="1">✕</button>' +
-        '</div>';
-        return '<div class="free-item' + (item.done?' done':'') + '">' +
-          '<div class="checkbox' + (item.done?' checked':'') + '" data-livre-toggle="' + item.id + '">✓</div>' +
-          '<span class="free-name">' + item.name + '</span>' +
-          '<button class="free-qty-badge" data-livre-edit="' + item.id + '">' + (item.qty||'—') + '</button>' +
-          '<button class="edit-btn" data-livre-edit="' + item.id + '">✏️</button>' +
-          '<button class="del-btn" data-livre-del="' + item.id + '">🗑</button>' +
-        '</div>';
+        var isEd = editingLivreId===item.id;
+        if (isEd) return '<div class="free-item">'+
+          '<div class="checkbox'+(item.done?' checked':'')+'" data-livre-toggle="'+item.id+'">✓</div>'+
+          '<input class="free-name-input" id="lv-n-'+item.id+'" value="'+item.name.replace(/"/g,'&quot;')+'">'+
+          '<input class="edit-qty" id="lv-q-'+item.id+'" value="'+(item.qty||'').replace(/"/g,'&quot;')+'" placeholder="Qtd." style="width:70px">'+
+          '<button class="save-btn" data-livre-save="'+item.id+'">OK</button>'+
+          '<button class="cancel-btn" data-livre-cancel="1">✕</button></div>';
+        return '<div class="free-item'+(item.done?' done':'')+'">'+
+          '<div class="checkbox'+(item.done?' checked':'')+'" data-livre-toggle="'+item.id+'">✓</div>'+
+          '<span class="free-name">'+item.name+'</span>'+
+          '<button class="free-qty-badge" data-livre-edit="'+item.id+'">'+(item.qty||'—')+'</button>'+
+          '<button class="edit-btn" data-livre-edit="'+item.id+'">✏️</button>'+
+          '<button class="del-btn" data-livre-del="'+item.id+'">🗑</button></div>';
       }).join('');
 
-  var clearBtn = doneCnt > 0
-    ? '<button style="background:rgba(255,255,255,.15);border:none;color:#fff;font-size:11px;padding:3px 9px;border-radius:8px;cursor:pointer;font-weight:600" data-clear-done="1">Remover marcados (' + doneCnt + ')</button>'
+  var clearBtn = doneCnt>0
+    ? '<button style="background:rgba(255,255,255,.15);border:none;color:#fff;font-size:11px;padding:3px 9px;border-radius:8px;cursor:pointer;font-weight:600" data-clear-done="1">Remover marcados ('+doneCnt+')</button>'
     : '';
 
-  return '<div class="nav"><div style="flex:1">' +
-      '<div class="nav-title">📝 Lista livre</div>' +
-      '<div class="nav-sub">Lista compartilhada em tempo real</div>' +
-    '</div>' + syncDot() + '</div>' +
-    '<div class="lista-livre">' +
-      '<div class="add-form">' +
-        '<div class="add-form-title">Adicionar item</div>' +
-        '<div class="add-inputs">' +
-          '<input class="add-name" id="add-name" placeholder="Nome do produto..." autocomplete="off">' +
-          '<input class="add-qty-input" id="add-qty" placeholder="Qtd." autocomplete="off">' +
-        '</div>' +
-        '<button class="add-submit" id="add-submit">+ Adicionar à lista</button>' +
-      '</div>' +
-      '<div class="block-card">' +
-        '<div class="block-hdr" style="background:#1a1a1a;color:#fff;justify-content:space-between">' +
-          '<span>🛍️ Lista (' + livreitems.length + ' itens)</span>' + clearBtn +
-        '</div>' +
-        rows +
-      '</div>' +
-    '</div>' + bottomTabs('livre');
+  return '<div class="nav"><div style="flex:1"><div class="nav-title">📝 Lista livre</div><div class="nav-sub">Lista compartilhada em tempo real</div></div>'+syncDot()+'</div>'+
+    '<div class="lista-livre">'+
+      '<div class="add-form"><div class="add-form-title">Adicionar item</div>'+
+        '<div class="add-inputs">'+
+          '<input class="add-name" id="add-name" placeholder="Nome do produto..." autocomplete="off">'+
+          '<input class="add-qty-input" id="add-qty" placeholder="Qtd." autocomplete="off">'+
+        '</div>'+
+        '<button class="add-submit" id="add-submit">+ Adicionar à lista</button>'+
+      '</div>'+
+      '<div class="block-card">'+
+        '<div class="block-hdr" style="background:#1a1a1a;color:#fff;justify-content:space-between">'+
+          '<span>🛍️ Lista ('+livreitems.length+' itens)</span>'+clearBtn+
+        '</div>'+rows+
+      '</div>'+
+    '</div>'+bottomTabs('livre');
 }
 
 // ============================
 // EVENTS
 // ============================
 function bindEvents() {
-  // navegação
   document.querySelectorAll('[data-goto]').forEach(function(el) {
     el.addEventListener('click', function() {
       var g = el.dataset.goto;
-      editingKey = null; editingLivreId = null;
-      if (g === 'lista') { semAtiva = parseInt(el.dataset.sem); view = 'lista'; }
-      else if (g === 'avulsas') { semAtiva = 'avulsas'; view = 'lista'; }
-      else view = g;
+      editingKey=null; editingLivreId=null;
+      if (g==='lista') { semAtiva=parseInt(el.dataset.sem); view='lista'; }
+      else if (g==='avulsas') { semAtiva='avulsas'; view='lista'; }
+      else view=g;
       render(); window.scrollTo(0,0);
     });
   });
 
-  // checkbox fixos
+  document.querySelectorAll('[data-receita]').forEach(function(el) {
+    el.addEventListener('click', function(e) {
+      e.stopPropagation();
+      receitaAtiva = el.dataset.receita;
+      view = 'receita';
+      render(); window.scrollTo(0,0);
+    });
+  });
+
   document.querySelectorAll('[data-toggle]').forEach(function(el) {
     el.addEventListener('click', function() {
-      var k = el.dataset.toggle;
-      checked[k] = !checked[k];
-      if (!checked[k]) delete checked[k];
+      var k=el.dataset.toggle;
+      checked[k]=!checked[k];
+      if(!checked[k]) delete checked[k];
       render(); saveChecked();
     });
   });
 
-  // edição completa
   document.querySelectorAll('[data-editfull]').forEach(function(el) {
     el.addEventListener('click', function(e) {
       e.stopPropagation();
-      editingKey = editingKey === el.dataset.editfull ? null : el.dataset.editfull;
+      editingKey=editingKey===el.dataset.editfull?null:el.dataset.editfull;
       render();
     });
   });
 
-  // edição qty
   document.querySelectorAll('[data-edit]').forEach(function(el) {
     el.addEventListener('click', function(e) {
       e.stopPropagation();
-      editingKey = editingKey === el.dataset.edit ? null : el.dataset.edit;
+      editingKey=editingKey===el.dataset.edit?null:el.dataset.edit;
       render();
-      setTimeout(function(){ var inp = document.getElementById('ei-qty'); if(inp){inp.focus();inp.select();} }, 60);
+      setTimeout(function(){ var inp=document.getElementById('ei-qty'); if(inp){inp.focus();inp.select();} },60);
     });
   });
 
-  // salvar edição
   document.querySelectorAll('[data-saveedit]').forEach(function(el) {
     el.addEventListener('click', function() {
-      var key = el.dataset.saveedit;
-      var name = (document.getElementById('ei-name')||{}).value||'';
-      var qty  = (document.getElementById('ei-qty')||{}).value||'';
-      name = name.trim(); qty = qty.trim();
-      if (name) { customItems[key] = { n: name, q: qty||'—' }; saveCustom(); showToast('Salvo ✓'); }
-      editingKey = null; render();
+      var key=el.dataset.saveedit;
+      var name=((document.getElementById('ei-name')||{}).value||'').trim();
+      var qty=((document.getElementById('ei-qty')||{}).value||'').trim();
+      if(name){ customItems[key]={n:name,q:qty||'—'}; saveCustom(); showToast('Salvo ✓'); }
+      editingKey=null; render();
     });
   });
+
   document.querySelectorAll('[data-canceledit]').forEach(function(el) {
     el.addEventListener('click', function(){ editingKey=null; render(); });
   });
 
-  // reset semana
   document.querySelectorAll('[data-reset]').forEach(function(el) {
     el.addEventListener('click', function(e) {
       e.stopPropagation();
-      var sid = parseInt(el.dataset.reset);
-      var sem = SEMANAS.filter(function(s){ return s.id===sid; })[0];
+      var sid=parseInt(el.dataset.reset);
+      var sem=SEMANAS.filter(function(s){ return s.id===sid; })[0];
       getAllKeys(sem).forEach(function(k){ delete checked[k]; });
       render(); saveChecked(); showToast('Semana limpa ✓');
     });
   });
+
   document.querySelectorAll('[data-reset-avulsas]').forEach(function(el) {
     el.addEventListener('click', function() {
       [0,1,2,3].forEach(function(i){ delete checked['av_'+i]; });
@@ -664,57 +1183,58 @@ function bindEvents() {
     });
   });
 
-  // LISTA LIVRE
-  var addBtn = document.getElementById('add-submit');
-  if (addBtn) addBtn.addEventListener('click', function() {
-    var name = (document.getElementById('add-name').value||'').trim();
-    var qty  = (document.getElementById('add-qty').value||'').trim();
-    if (!name) { showToast('Digite o nome do item'); return; }
-    addLivreItem(name, qty);
-    document.getElementById('add-name').value = '';
-    document.getElementById('add-qty').value = '';
+  var addBtn=document.getElementById('add-submit');
+  if(addBtn) addBtn.addEventListener('click', function() {
+    var name=(document.getElementById('add-name').value||'').trim();
+    var qty=(document.getElementById('add-qty').value||'').trim();
+    if(!name){ showToast('Digite o nome do item'); return; }
+    addLivreItem(name,qty);
+    document.getElementById('add-name').value='';
+    document.getElementById('add-qty').value='';
     document.getElementById('add-name').focus();
   });
 
-  var addName = document.getElementById('add-name');
-  if (addName) addName.addEventListener('keydown', function(e){
-    if (e.key==='Enter') document.getElementById('add-submit').click();
-  });
+  var addName=document.getElementById('add-name');
+  if(addName) addName.addEventListener('keydown', function(e){ if(e.key==='Enter') document.getElementById('add-submit').click(); });
 
   document.querySelectorAll('[data-livre-toggle]').forEach(function(el) {
     el.addEventListener('click', function() {
-      var id = el.dataset.livreToggle;
-      var item = livreitems.filter(function(i){ return i.id===id; })[0];
-      if (item) updateLivreItem(id, { done: !item.done });
+      var id=el.dataset.livreToggle;
+      var item=livreitems.filter(function(i){ return i.id===id; })[0];
+      if(item) updateLivreItem(id,{done:!item.done});
     });
   });
+
   document.querySelectorAll('[data-livre-edit]').forEach(function(el) {
     el.addEventListener('click', function(e) {
       e.stopPropagation();
-      editingLivreId = editingLivreId === el.dataset.livreEdit ? null : el.dataset.livreEdit;
+      editingLivreId=editingLivreId===el.dataset.livreEdit?null:el.dataset.livreEdit;
       render();
-      setTimeout(function(){ var inp = document.getElementById('lv-n-'+editingLivreId); if(inp) inp.focus(); }, 60);
+      setTimeout(function(){ var inp=document.getElementById('lv-n-'+editingLivreId); if(inp) inp.focus(); },60);
     });
   });
+
   document.querySelectorAll('[data-livre-save]').forEach(function(el) {
     el.addEventListener('click', function() {
-      var id = el.dataset.livreSave;
-      var name = (document.getElementById('lv-n-'+id)||{}).value||'';
-      var qty  = (document.getElementById('lv-q-'+id)||{}).value||'';
-      name = name.trim();
-      if (name) { updateLivreItem(id, { name: name, qty: qty.trim() }); showToast('Salvo ✓'); }
-      editingLivreId = null; render();
+      var id=el.dataset.livreSave;
+      var name=((document.getElementById('lv-n-'+id)||{}).value||'').trim();
+      var qty=((document.getElementById('lv-q-'+id)||{}).value||'').trim();
+      if(name){ updateLivreItem(id,{name:name,qty:qty}); showToast('Salvo ✓'); }
+      editingLivreId=null; render();
     });
   });
+
   document.querySelectorAll('[data-livre-cancel]').forEach(function(el) {
     el.addEventListener('click', function(){ editingLivreId=null; render(); });
   });
+
   document.querySelectorAll('[data-livre-del]').forEach(function(el) {
     el.addEventListener('click', function(e) {
       e.stopPropagation();
       deleteLivreItem(el.dataset.livreDel);
     });
   });
+
   document.querySelectorAll('[data-clear-done]').forEach(function(el) {
     el.addEventListener('click', function() {
       livreitems.filter(function(i){ return i.done; }).forEach(function(i){ deleteLivreItem(i.id); });
@@ -723,9 +1243,6 @@ function bindEvents() {
   });
 }
 
-// ============================
-// INIT
-// ============================
 initSync();
 </script>
 </body>
